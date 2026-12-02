@@ -15,10 +15,8 @@
 ## 🧑‍💻 Sobre mim
 
 - 🎓 Estudante de **Análise e Desenvolvimento de Sistemas** no Instituto Infnet (desde julho de 2025)
-- 🎯 Foco em **backend**: Java, Spring Boot, Node.js, APIs REST e bancos de dados SQL e NoSQL
+- 🎯 Foco em **backend**: Java, Spring Boot, Node.js,C#, .NET, APIs REST e bancos de dados SQL e NoSQL
 - 🚀 Desenvolvi o **SinkDrive**, uma aplicação web em C# e ASP.NET Core com autenticação e PostgreSQL
-- 📍 Campina Grande, PB, Brasil 🇧🇷
-- 🌎 Idiomas: Português (nativo) e Inglês (básico)
 
 ---
 
